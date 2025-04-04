@@ -2,7 +2,7 @@
 
 ## Poker Game Structure
 
-`Sets``
+`Sets`
 
 A Set represents a gaming session at a poker table. It's a series of hands (games) played by the same players at the same table. In the code, the Set class is defined as follows:
 
