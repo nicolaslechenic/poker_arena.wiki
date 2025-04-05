@@ -50,3 +50,23 @@ lib/
     ├── serializers/       # Converting objects to JSON
     └── controllers/       # HTTP request handling
 ```
+
+## Architecture
+
+Poker Arena follows a clean architecture approach with domain-driven design principles. The codebase is organized into the following layers:
+
+### Domain Layer
+- **Entities**: Core business objects like `Card`, `Game`, `Player`, `Table`, etc.
+- **Services**: Domain logic and business rules
+
+### Application Layer
+- **Use Cases**: Application-specific logic that orchestrates the flow of data to and from entities
+
+### Infrastructure Layer
+- **Repositories**: Data persistence and retrieval
+- **Persistence**: Database-related code
+
+### Interfaces Layer
+- **Controllers**: HTTP request handling
+- **Presenters**: Formatting data for presentation
+- **Serializers**: Converting objects to JSON/other formats
