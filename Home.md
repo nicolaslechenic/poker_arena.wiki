@@ -48,5 +48,5 @@ lib/
 └── interfaces/
     ├── presenters/        # Formatting data for presentation
     ├── serializers/       # Converting objects to JSON
-    └── web/               # HTTP request handling
+    └── controllers/       # HTTP request handling
 ```
