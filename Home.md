@@ -28,3 +28,25 @@ A set contains multiple games (poker hands)
 It keeps track of the button (dealer) position, which rotates after each hand
 It maintains a reference to the players participating in the session
 
+
+
+---
+
+## Project Structure
+
+```
+lib/
+├── application/
+│   └── use_cases/         # Application-specific logic
+├── domain/
+│   ├── entities/          # Core business objects
+│   │   └── combos/        # Poker hand combinations
+│   └── services/          # Domain logic and business rules
+├── infrastructure/
+│   ├── persistence/       # Database-related code
+│   └── repositories/      # Data persistence and retrieval
+└── interfaces/
+    ├── presenters/        # Formatting data for presentation
+    ├── serializers/       # Converting objects to JSON
+    └── web/               # HTTP request handling
+```
