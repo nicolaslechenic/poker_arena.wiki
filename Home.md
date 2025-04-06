@@ -150,3 +150,153 @@ GET /api/tables/:name/hand_histories
 ```
 
 This provides a complete record of all poker hands played on the platform.
+
+
+Hand history goal : 
+
+```json
+{
+  "sets": [
+    {
+      "positions": {
+        "0": "Vilain",
+        "1": "Hero"
+      },
+      "games": [
+        {
+          "actions": [
+            { 
+              "pseudo": "Vilain", 
+              "stack": 99.5,
+              "action": "bet",
+              "value": 0.5, 
+              "cards": [],
+              "pot": 0.5
+            },
+            { 
+              "pseudo": "Hero", 
+              "stack": 99, 
+              "action": "bet",
+              "value": 1, 
+              "cards": [],
+              "pot": 1.5
+            }
+          ],
+          "board": [],
+          "round": "blind"
+        },
+        {
+          "actions": [
+            { 
+              "pseudo": "Vilain", 
+              "stack": 99,
+              "action": "call",
+              "value": 0.5, 
+              "cards": ["xX", "xX"],
+              "pot": 2
+            },
+            { 
+              "pseudo": "Hero", 
+              "stack": 99, 
+              "action": "check",
+              "value": 0, 
+              "cards": ["xX", "xX"],
+              "pot": 2
+            }
+          ],
+          "board": [],
+          "round": "preflop"
+        },
+        {
+          "actions": [
+            { 
+              "pseudo": "Vilain", 
+              "stack": 97.5,
+              "action": "bet",
+              "value": 1.5, 
+              "cards": ["xX", "xX"],
+              "pot": 3.5
+            },
+            { 
+              "pseudo": "Hero", 
+              "stack": 97.5, 
+              "action": "call",
+              "value": 1.5, 
+              "cards": ["xX", "xX"],
+              "pot": 5
+            }
+          ],
+          "board": ["♥A", "♦K", "♣7"],
+          "round": "flop"
+        },
+        {
+          "actions": [
+            { 
+              "pseudo": "Vilain", 
+              "stack": 94,
+              "action": "bet",
+              "value": 3.5, 
+              "cards": ["xX", "xX"],
+              "pot": 8.5
+            },
+            { 
+              "pseudo": "Hero", 
+              "stack": 94, 
+              "action": "call",
+              "value": 3.5, 
+              "cards": ["xX", "xX"],
+              "pot": 12
+            }
+          ],
+          "board": ["♥A", "♦K", "♣7", "♦Q"],
+          "round": "turn"
+        },
+        {
+          "actions": [
+            { 
+              "pseudo": "Vilain", 
+              "stack": 84,
+              "action": "bet",
+              "value": 10, 
+              "cards": ["xX", "xX"],
+              "pot": 22
+            },
+            { 
+              "pseudo": "Hero", 
+              "stack": 84, 
+              "action": "call",
+              "value": 10, 
+              "cards": ["xX", "xX"],
+              "pot": 32
+            }
+          ],
+          "board": ["♥A", "♦K", "♣7", "♦Q", "♦10"],
+          "round": "river"
+        },
+        {
+          "actions": [
+            { 
+              "pseudo": "Vilain", 
+              "stack": 84,
+              "action": "bet",
+              "value": 10, 
+              "cards": ["♥J", "♦8"],
+              "pot": 22
+            },
+            { 
+              "pseudo": "Hero", 
+              "stack": 84, 
+              "action": "call",
+              "value": 10, 
+              "cards": ["♦7", "♦9"],
+              "pot": 32
+            }
+          ],
+          "board": ["♥A", "♦K", "♣7", "♦Q", "♦10"],
+          "round": "showdown"
+        }
+      ]
+    }
+  ]
+}
+```
